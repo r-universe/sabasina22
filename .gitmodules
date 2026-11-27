@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "DTS"]
 	path = DTS
-	url = https://github.com/cran/DTS
+	url = https://github.com/sabasina22/dts
